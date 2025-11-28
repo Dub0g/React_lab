@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 320 80">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0ea5d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="80" rx="12" fill="transparent"/>
+  <g transform="translate(14,12)">
+    <circle cx="24" cy="24" r="20" fill="url(#g1)" />
+    <path d="M16 20 L28 24 L16 28 Z" fill="white" transform="translate(4,0) scale(0.9)"/>
+    <text x="64" y="34" font-family="Poppins, Arial, sans-serif" font-size="24" fill="#ffffff" font-weight="700">Gadget Lab</text>
+  </g>
+</svg>
